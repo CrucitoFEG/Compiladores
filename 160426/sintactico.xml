@@ -1,0 +1,12 @@
+<empresa>
+  <empleado>
+    <nit>1234567</nit>
+    <nombre>Ana</nombre>
+    <edad>30</edad>
+  </empleado>
+  <empleado>
+    <nit>8901234</nit>
+    <nombre>Carlos</nombre>
+    <edad>28</edad>
+  </empleado>
+</empresa>
